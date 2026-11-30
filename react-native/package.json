@@ -1,0 +1,32 @@
+{
+  "name": "@swoopads/react-native",
+  "version": "0.1.0",
+  "description": "Swoop Ads for React Native and Expo: banner, native ad, offers screen and rewarded video. Pure-JS units (works in Expo Go); uses the native Swoop SDKs when they are linked.",
+  "license": "MIT",
+  "main": "src/index.tsx",
+  "types": "src/index.tsx",
+  "files": [
+    "src",
+    "android",
+    "ios"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-native": ">=0.73",
+    "react-native-webview": ">=13"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "typescript": "^5.6.3",
+    "vitest": "^3.2.4"
+  },
+  "peerDependenciesMeta": {
+    "react-native-webview": {
+      "optional": true
+    }
+  }
+}

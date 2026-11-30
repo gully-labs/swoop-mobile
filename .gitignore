@@ -1,0 +1,11 @@
+out/
+**/build/
+.gradle/
+android/local.properties
+.idea/
+*.iml
+node_modules/
+.build/
+.swiftpm/
+DerivedData/
+unity/**/*.meta.tmp

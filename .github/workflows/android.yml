@@ -1,0 +1,18 @@
+# Android SDK: unit tests + AAR + sample APK. NOT ENABLED (Actions off for this org); the same steps are run by hand on a build server
+# is what was actually run. Manual trigger only.
+name: android
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build-test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '17' }
+      - uses: android-actions/setup-android@v3
+      - working-directory: android
+        run: ./gradlew --no-daemon :swoop:testDebugUnitTest :swoop:assembleRelease :sample:assembleDebug

@@ -1,0 +1,24 @@
+# XcodeGen project for the iOS sample (https://github.com/yonaskolb/XcodeGen, MIT): `xcodegen generate` then open SwoopSample.xcodeproj.
+# NOT BUILT in this repository (no Mac on the build machines). It uses the Swift package two folders up.
+name: SwoopSample
+options:
+  bundleIdPrefix: xyz.swoopads
+  deploymentTarget:
+    iOS: "15.0"
+packages:
+  SwoopAds:
+    path: ../..
+targets:
+  SwoopSample:
+    type: application
+    platform: iOS
+    sources: [SwoopSample]
+    dependencies:
+      - package: SwoopAds
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: xyz.swoopads.sample
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        MARKETING_VERSION: 0.1.0
+        CURRENT_PROJECT_VERSION: 1

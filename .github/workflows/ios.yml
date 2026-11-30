@@ -1,0 +1,20 @@
+# iOS SDK: build the Swift package for iOS and run its tests. NOT ENABLED: GitHub Actions is off for this org until the owner
+# turns it on (macOS minutes are billed). Run by hand: Actions > ios > Run workflow.
+name: ios
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build-test:
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unit tests (macOS host, core)
+        run: swift test
+      - name: Build for iOS (UIKit + SwiftUI surface)
+        run: |
+          xcodebuild -scheme SwoopAds -destination 'generic/platform=iOS Simulator' -sdk iphonesimulator build | tail -40
+      - name: Privacy manifest is a valid plist
+        run: plutil -lint Sources/SwoopAds/Resources/PrivacyInfo.xcprivacy

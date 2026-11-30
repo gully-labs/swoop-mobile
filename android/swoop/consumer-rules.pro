@@ -1,0 +1,1 @@
+-keep class xyz.swoopads.sdk.** { public *; }

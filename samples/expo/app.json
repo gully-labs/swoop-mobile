@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Swoop sample",
+    "slug": "swoop-expo-sample",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "ios": { "bundleIdentifier": "xyz.swoopads.sample.expo" },
+    "android": { "package": "xyz.swoopads.sample.expo" }
+  }
+}

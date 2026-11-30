@@ -1,0 +1,11 @@
+{
+  "name": "com.swoopads.sdk",
+  "version": "0.1.0",
+  "displayName": "Swoop Ads",
+  "description": "Swoop Ads for Unity games: banner and native units drawn with UGUI (exact size or nothing), offers screen and opt-in rewarded video through the native Swoop SDKs on Android and iOS, the Swoop web tag on WebGL. No device ad id, no storage.",
+  "unity": "2021.3",
+  "license": "MIT",
+  "author": { "name": "Gully Labs", "url": "https://swoopads.xyz" },
+  "documentationUrl": "https://docs.swoopads.xyz/mobile/",
+  "samples": [{ "displayName": "Basic banner and offers button", "description": "One banner with its label row and an Earn rewards button, in test mode.", "path": "Samples~/Basic" }]
+}

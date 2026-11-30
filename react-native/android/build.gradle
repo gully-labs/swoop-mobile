@@ -1,0 +1,12 @@
+// React Native native module (autolinked). NOT BUILT here: needs a React Native app. Wraps the Android Swoop SDK.
+apply plugin: 'com.android.library'
+apply plugin: 'org.jetbrains.kotlin.android'
+android {
+    namespace 'xyz.swoopads.rn'
+    compileSdk 36
+    defaultConfig { minSdk 24 }
+}
+dependencies {
+    implementation 'com.facebook.react:react-android'
+    implementation 'xyz.swoopads:swoop-android:0.1.0' // or files('libs/swoop-android-0.1.0.aar') until published
+}
