@@ -7,6 +7,17 @@ size or nothing, opens off screen, view counted only while half on screen). Phas
 (`render = NATIVE`). See docs/mobile-serve.md section 10. The web-view wrapper page is local: it frames the unit page's origin and
 loads no remote script (its own policy is `default-src 'none'; frame-src <unit origin>`), so there is no script to pin with a hash.
 
+## Quick start
+
+Nothing is on a package registry yet. Today you can build the Android library and its sample app from a checkout:
+
+```sh
+git clone https://github.com/gully-labs/swoop-mobile && cd swoop-mobile/android
+gradle test :sample:assembleDebug   # Gradle 8+, JDK 17 and the Android SDK (no wrapper in the repo yet)
+```
+
+iOS: add `https://github.com/gully-labs/swoop-mobile` in Xcode with Swift Package Manager (branch `main`); the UIKit/SwiftUI layer has not been compiled on a Mac yet. Integration guide: [docs.swoopads.xyz/mobile](https://docs.swoopads.xyz/mobile/?utm_source=github&utm_medium=readme&utm_campaign=swoop-mobile) · Swoop Ads: [swoopads.xyz](https://swoopads.xyz/?utm_source=github&utm_medium=readme&utm_campaign=swoop-mobile). Star the repo to follow the first release.
+
 | Folder | What | State (2026-11-29) |
 |---|---|---|
 | `docs/mobile-serve.md` | The serve contract every SDK follows (request, beacons, rules) | written |
