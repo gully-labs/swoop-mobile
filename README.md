@@ -1,3 +1,31 @@
+<!-- gully-header:start (generated: gully-labs/.github brand/readme, do not edit by hand) -->
+<a href="https://swoopads.xyz">
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/swoop-mobile-dark-narrow.svg">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/swoop-mobile-light-narrow.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/swoop-mobile-dark.svg">
+    <img alt="Swoop Ads: swoop-mobile. Swoop Ads in phone apps and games. Native SDKs for Android, iOS, React Native and Unity. Not published yet: build from a checkout." src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/swoop-mobile-light.svg" width="100%">
+  </picture>
+</a>
+
+<p align="center">
+  <a href="https://swoopads.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/swoop/site-dark.svg"><img alt="Website: swoopads.xyz" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/swoop/site-light.svg" height="40"></picture></a>
+  <a href="https://docs.swoopads.xyz/mobile/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/swoop/docs-mobile-dark.svg"><img alt="Swoop Ads mobile docs" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/swoop/docs-mobile-light.svg" height="40"></picture></a>
+  <a href="https://app.swoopads.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/swoop/app-dark.svg"><img alt="Open the Swoop Ads app" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/swoop/app-light.svg" height="40"></picture></a>
+  <a href="https://t.me/SwoopAdsBot"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/swoop/bot-dark.svg"><img alt="Swoop Ads bot on Telegram" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/swoop/bot-light.svg" height="40"></picture></a>
+  <a href="https://github.com/gully-labs/swoop-mobile"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/swoop/github-dark.svg"><img alt="swoop-mobile on GitHub" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/swoop/github-light.svg" height="40"></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/gully-labs/swoop-mobile/blob/HEAD/LICENSE"><img alt="Licence" src="https://img.shields.io/github/license/gully-labs/swoop-mobile?color=FF5A36"></a>
+</p>
+
+**What it is:** Native Swoop Ads SDKs for phone apps and games: Kotlin, Swift, React Native and Unity. **Not published** to any registry yet. MIT.  
+**Install:** `git clone https://github.com/gully-labs/swoop-mobile && cd swoop-mobile/android`  
+**First call:** `gradle test :sample:assembleDebug`: builds the Android library and sample app (Gradle 8+, JDK 17)
+
+---
+<!-- gully-header:end -->
+
 # swoop-mobile
 
 Native Swoop Ads SDKs for phone apps and games. **Not published.** MIT.
